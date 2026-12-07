@@ -22,7 +22,7 @@ android {
         getByName("main") {
             manifest.srcFile("build-check/AndroidManifest.xml")
             kotlin.setSrcDirs(listOf("tokens", "components/button/java"))
-            res.setSrcDirs(listOf("tokens/res", "components/button/res"))
+            res.setSrcDirs(listOf("tokens/res", "components/button/res", "icons/res"))
         }
         flavorDirs.forEach { getByName(it) { res.setSrcDirs(listOf("tokens/flavors/$it/res")) } }
     }
